@@ -2497,6 +2497,12 @@ JPC_CharacterVirtual_GetLinearVelocity(const JPC_CharacterVirtual *in_character,
 
 JPC_API void
 JPC_CharacterVirtual_SetLinearVelocity(JPC_CharacterVirtual *in_character, const float in_linear_velocity[3]);
+
+JPC_API uint64_t
+JPC_CharacterVirtual_GetUserData(const JPC_CharacterVirtual *in_character);
+
+JPC_API void
+JPC_CharacterVirtual_SetUserData(JPC_CharacterVirtual *in_character, uint64_t in_user_data);
 //--------------------------------------------------------------------------------------------------
 #ifdef __cplusplus
 }

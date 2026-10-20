@@ -2577,6 +2577,13 @@ pub const CharacterVirtual = opaque {
     pub fn setLinearVelocity(character: *CharacterVirtual, velocity: [3]f32) void {
         c.JPC_CharacterVirtual_SetLinearVelocity(@as(*c.JPC_CharacterVirtual, @ptrCast(character)), &velocity);
     }
+
+    pub fn getUserData(character: *const CharacterVirtual) u64 {
+        return c.JPC_CharacterVirtual_GetUserData(@as(*const c.JPC_CharacterVirtual, @ptrCast(character)));
+    }
+    pub fn setUserData(character: *CharacterVirtual, user_data: u64) void {
+        return c.JPC_CharacterVirtual_SetUserData(@as(*c.JPC_CharacterVirtual, @ptrCast(character)), user_data);
+    }
 };
 //--------------------------------------------------------------------------------------------------
 //
