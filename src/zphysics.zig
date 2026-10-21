@@ -446,7 +446,7 @@ pub const CharacterContactListener = extern struct {
         onContactValidate: *const fn (
             self: *CharacterContactListener,
             character: *const CharacterVirtual,
-            body: *const Body,
+            body: *const BodyId,
             sub_shape_id: *const SubShapeId,
         ) callconv(.c) bool,
         onCharacterContactValidate: *const fn (
@@ -458,7 +458,7 @@ pub const CharacterContactListener = extern struct {
         onContactAdded: *const fn (
             self: *CharacterContactListener,
             character: *const CharacterVirtual,
-            body: *const Body,
+            body_id: *const BodyId,
             sub_shape_id: *const SubShapeId,
             contact_position: *const [3]Real,
             contact_normal: *const [3]f32,
@@ -467,7 +467,7 @@ pub const CharacterContactListener = extern struct {
         onContactPersisted: *const fn (
             self: *CharacterContactListener,
             character: *const CharacterVirtual,
-            body: *const Body,
+            body_id: *const BodyId,
             sub_shape_id: *const SubShapeId,
             contact_position: *const [3]Real,
             contact_normal: *const [3]f32,
@@ -476,7 +476,7 @@ pub const CharacterContactListener = extern struct {
         onContactRemoved: *const fn (
             self: *CharacterContactListener,
             character: *const CharacterVirtual,
-            body: *const Body,
+            body_id: *const BodyId,
             sub_shape_id: *const SubShapeId,
         ) callconv(.c) void,
         onCharacterContactAdded: *const fn (
@@ -506,7 +506,7 @@ pub const CharacterContactListener = extern struct {
         onContactSolve: *const fn (
             self: *CharacterContactListener,
             character: *const CharacterVirtual,
-            body: *const Body,
+            body: *const BodyId,
             sub_shape_id: *const SubShapeId,
             contact_position: *const [3]Real,
             contact_normal: *const [3]f32,
